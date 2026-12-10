@@ -11,9 +11,11 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/takeit-sessions.png" width="32%" alt="Pick a running Claude session and take it over">
-  <img src="docs/images/takeit-progress.png" width="32%" alt="Live progress from the session you control, and what was typed at the desk">
-  <img src="docs/images/question-poll.png" width="32%" alt="Claude's question arrives as a Telegram poll">
+  <a href="https://github.com/tharushaudana/TharOS/releases/download/v1.8.0/tharos-demo.mp4">
+    <img src="docs/images/demo.gif" width="90%" alt="Demo: Telegram takes over the Claude Code terminal in VS Code, then Claude asks a question as a Telegram poll">
+  </a><br>
+  <sub>▶ <a href="https://github.com/tharushaudana/TharOS/releases/download/v1.8.0/tharos-demo.mp4"><b>Watch the full demo (1:50)</b></a>:
+  take over a terminal, answer Claude's question with a poll, a screenshot from the PC, clipboard, reminders</sub>
 </p>
 
 ---
