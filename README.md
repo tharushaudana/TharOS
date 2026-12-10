@@ -230,8 +230,8 @@ Contributions are welcome! Bug reports, ideas and pull requests all help. Some g
 - **Other platforms**: `/takeit` and the PC tools are Windows-only today; macOS/Linux equivalents would be great.
 - **Docs and translations.**
 
-Before opening a pull request, please run `python -m py_compile tharos/*.py *.py hooks/*.py`, test the change
-from Telegram, and add a line to [docs/CHANGELOG.md](docs/CHANGELOG.md) for anything users will notice.
+Before opening a pull request, please run `python -m py_compile tharos/*.py *.py hooks/*.py` and the tests
+(`python -m unittest discover -s tests`), test the change from Telegram, and add a line to [docs/CHANGELOG.md](docs/CHANGELOG.md) for anything users will notice.
 Test anything that types, clicks or clears on a window you create yourself, never on an app holding real
 documents. Keep the core on the Python standard library; optional features may use the packages in
 `requirements.txt`. For larger changes, open an issue first so we can agree on the approach.

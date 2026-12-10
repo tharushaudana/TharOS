@@ -3,6 +3,7 @@
 ## Docs: 2026-12-10
 - New README: what sets TharOS apart (taking over the real desk session, questions as polls, PC control, clipboard), a comparison with typical bridges and the official Remote Control / Channels, and screenshots from the chat (`docs/images/`, names in reply quotes replaced with "You").
 - MIT license (`LICENSE`), and a Contributing section in the README.
+- Tests for schedule parsing and memory safety (`tests/`, run with `python -m unittest discover -s tests`), contributed by @krahul70248 (#5).
 - A demo: a GIF at the top of the README and the full video (1:50) on the v1.8.0 release.
 - Issue templates (bug, feature), a pull-request checklist, and a social preview image (`assets/social-preview.png`). Code examples no longer use real project or contact names.
 - `requirements.txt` now lists the optional packages behind PC control, screenshots, clipboard images and voice notes (comtypes, pywin32, mss, Pillow, faster-whisper).

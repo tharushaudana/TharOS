@@ -5,6 +5,7 @@
 ## Checklist
 
 - [ ] `python -m py_compile tharos/*.py *.py hooks/*.py` passes
+- [ ] `python -m unittest discover -s tests` passes
 - [ ] Tested from Telegram (say how)
 - [ ] Anything that types, clicks or clears was tested on a window the test created, not on real documents
 - [ ] Added a line to `docs/CHANGELOG.md` for anything users will notice
